@@ -7,5 +7,5 @@
 5. Registration / Tickets
 6. Categories
 7. Bookmark events
-8. Bonus: Google Maps integration
-9. Bonus: Search
+* Bonus: Google Maps integration
+* Bonus: Search
