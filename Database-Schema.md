@@ -40,13 +40,13 @@
 
 | column name | data type | validations |
 |:-----------:|:---------:|:-----------:|
-|   event_id  |  integer  |   not null  |
-|   user_id   |  integer  |   not null  |
+|   `event_id`  |  integer  |   not null  |
+|   `user_id`   |  integer  |   not null  |
 
 ### Categories Joins Table
 
 | column name | data type | validations |
 |:-----------:|:---------:|:-----------:|
-|   event_id  |  integer  |   not null  |
-| category_id |  integer  |   not null  |
+|   `event_id`  |  integer  |   not null  |
+| `category_id` |  integer  |   not null  |
 
