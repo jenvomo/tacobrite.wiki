@@ -1,6 +1,6 @@
 Welcome to the Eventbrite_Clone wiki!
 
-Alt-H1
+Eventbrite Clone Design Documents
 ======
 
 * [MVP List](https://github.com/jenkennedy/Eventbrite_Clone/wiki/MVP-List)
