@@ -1,1 +1,30 @@
-...
+### Users Table
+
+|   column name   | data type |        validations        |
+|:---------------:|:---------:|:-------------------------:|
+|      email      |   string  | not null, unique, indexed |
+| password_digest |   string  |          not null         |
+|  session_token  |   string  | not null, unique, indexed |
+
+### Events Table
+
+| column name | data type | validations |
+|:-----------:|:---------:|:-----------:|
+|    title    |   string  |   not null  |
+| description |    text   |   not null  |
+|     date    |    date   |   not null  |
+|     time    |    time   |   not null  |
+|   location  |   string  |   not null  |
+|     tags    |   string  |             |
+
+### Registration / Tickets Table
+
+|  column name  | data type | validations |
+|:-------------:|:---------:|:-----------:|
+|    event_id   |  integer  |   not null  |
+|     price     |   float   |   not null  |
+|      fee      |   float   |   not null  |
+|      info     |    text   |      -      |
+| sale_end_date |  datetime |   not null  |
+
+### Categories Table
