@@ -10,29 +10,29 @@
 
 | column name | data type | validations |
 |:-----------:|:---------:|:-----------:|
-|    title    |   string  |   not null  |
-| description |    text   |   not null  |
-|     date    |    date   |   not null  |
-|     time    |    time   |   not null  |
-|   location  |   string  |   not null  |
-|     tags    |   string  |             |
+|    `title`    |   string  |   not null  |
+| `description` |    text   |   not null  |
+|     `date`    |    date   |   not null  |
+|     `time`    |    time   |   not null  |
+|   `location`  |   string  |   not null  |
+|     `tags`    |   string  |             |
 
 ### Registration / Tickets Table
 
 |  column name  | data type | validations |
 |:-------------:|:---------:|:-----------:|
-|    event_id   |  integer  |   not null  |
-|     price     |   float   |   not null  |
-|      fee      |   float   |   not null  |
-|      info     |    text   |      -      |
-| sale_end_date |  datetime |   not null  |
+|    `event_id`   |  integer  |   not null  |
+|     `price`     |   float   |   not null  |
+|      `fee`      |   float   |   not null  |
+|      `info`     |    text   |      -      |
+| `sale_end_date` |  datetime |   not null  |
 
 ### Categories Table
 
 | column name | data type | validations |
 |:-----------:|:---------:|:-----------:|
-|    title    |   string  |   not null  |
-| description |    text   |   not null  |
+|    `title`    |   string  |   not null  |
+| `description` |    text   |   not null  |
 
 ## Joins Tables
 
