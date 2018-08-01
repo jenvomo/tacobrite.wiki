@@ -28,3 +28,25 @@
 | sale_end_date |  datetime |   not null  |
 
 ### Categories Table
+
+| column name | data type | validations |
+|:-----------:|:---------:|:-----------:|
+|    title    |   string  |   not null  |
+| description |    text   |   not null  |
+
+## Joins Tables
+
+### My Tickets Joins Table
+
+| column name | data type | validations |
+|:-----------:|:---------:|:-----------:|
+|   event_id  |  integer  |   not null  |
+|   user_id   |  integer  |   not null  |
+
+### Categories Joins Table
+
+| column name | data type | validations |
+|:-----------:|:---------:|:-----------:|
+|   event_id  |  integer  |   not null  |
+| category_id |  integer  |   not null  |
+
