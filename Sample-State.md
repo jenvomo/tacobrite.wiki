@@ -1,3 +1,5 @@
+## State Shape
+
 ```js
 {
   entities: {
