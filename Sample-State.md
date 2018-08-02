@@ -3,31 +3,36 @@
 {
   entities: {
     users: {
-      id: 1,
-      email: 'aAOffice@aa.io',
-      passwordDigest: 'hkjh34k23jh',
-      sessionToken: 'kjhsdlfkaskjhdf'
+      1: {
+        id: 1,
+        email: 'aAOffice@aa.io',
+        events: [1]
+      }
     },
     events: {
-      id: 1,
-      title: 'aA Happy Hour',
-      description: 'Come join your cohort mates for a brewski',
-      date: 'Aug 3 2018',
-      time: ,
-      location: 'aA office',
-      tags: [1]
+      1: {
+        id: 1,
+        title: 'aA Happy Hour',
+        description: 'Come join your cohort mates for a brewski',
+        date: 'Aug 3 2018',
+        time: ,
+        location: 'aA office',
+        tags: [1]
+      }
     },
     tickets: {},
     categories: {
-      id: 1,
-      title: 'Networking',
-      description: 'Hobbiests unit, business meetups, and discussions'
+      1: {
+        id: 1,
+        title: 'Networking',
+        description: 'Hobbiests unit, business meetups, and discussions'
+      }
     }
   },
-  session: {
-    currentUser: 1
+  session: { currentUser: 1 },
+  ui: {
+    loading: true/false
   },
-  ui: {},
   errors: {
     usersErrors: {},
     eventsErrors: {},
