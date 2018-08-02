@@ -1,6 +1,6 @@
 ### Users Table
 
-|   column name   | data type |        validations        |
+|   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
 |      `email`      |   string  | not null, unique, indexed |
 | `password_digest` |   string  |          not null         |
@@ -8,7 +8,7 @@
 
 ### Events Table
 
-| column name | data type | validations |
+| column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
 |    `title`    |   string  |   not null  |
 | `description` |    text   |   not null  |
@@ -19,7 +19,7 @@
 
 ### Registration / Tickets Table
 
-|  column name  | data type | validations |
+|  column name  | data type |   details   |
 |:-------------:|:---------:|:-----------:|
 |    `event_id`   |  integer  |   not null  |
 |     `price`     |   float   |   not null  |
@@ -29,7 +29,7 @@
 
 ### Categories Table
 
-| column name | data type | validations |
+| column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
 |    `title`    |   string  |   not null  |
 | `description` |    text   |   not null  |
@@ -38,14 +38,14 @@
 
 ### My Tickets Joins Table
 
-| column name | data type | validations |
+| column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
 |   `event_id`  |  integer  |   not null  |
 |   `user_id`   |  integer  |   not null  |
 
 ### Categories Joins Table
 
-| column name | data type | validations |
+| column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
 |   `event_id`  |  integer  |   not null  |
 | `category_id` |  integer  |   not null  |
