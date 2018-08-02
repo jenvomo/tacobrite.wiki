@@ -2,6 +2,7 @@
 
 |   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
+|        `id`       |  integer  | not null, unique, indexed, primary key |
 |      `email`      |   string  | not null, unique, indexed |
 | `password_digest` |   string  |          not null         |
 |  `session_token`  |   string  | not null, unique, indexed |
@@ -10,12 +11,13 @@
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
+|    `id`    |   integer  |   not null, unique, indexed, primary key  |
 |    `title`    |   string  |   not null  |
 | `description` |    text   |   not null  |
 |     `date`    |    date   |   not null  |
 |     `time`    |    time   |   not null  |
 |   `location`  |   string  |   not null  |
-|     `tags`    |   string  |             |
+|     `tags`    |   string  |      -      |
 
 ### Registration / Tickets Table
 
@@ -49,4 +51,3 @@
 |:-----------:|:---------:|:-----------:|
 |   `event_id`  |  integer  |   not null  |
 | `category_id` |  integer  |   not null  |
-
