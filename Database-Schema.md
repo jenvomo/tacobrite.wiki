@@ -30,7 +30,7 @@
 |      `info`     |    text   |      -      |
 | `sale_end_date` |  datetime |   not null  |
 
-* event_id will correspond to the event the ticket is for
+* `event_id` will correspond to the event the ticket is for
 
 ### Categories Table
 
