@@ -23,7 +23,8 @@
 
 |  column name  | data type |   details   |
 |:-------------:|:---------:|:-----------:|
-|    `event_id`   |  integer  |   not null  |
+|    `id`   |  integer  |   not null, unique, indexed, primary key  |
+|    `event_id`   |  integer  |   not null, foreign key  |
 |     `price`     |   float   |   not null  |
 |      `fee`      |   float   |   not null  |
 |      `info`     |    text   |      -      |
@@ -33,6 +34,7 @@
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
+|    `id`    |   integer  |   not null, unique, indexed, primary key  |
 |    `title`    |   string  |   not null  |
 | `description` |    text   |   not null  |
 
@@ -42,12 +44,12 @@
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
-|   `event_id`  |  integer  |   not null  |
-|   `user_id`   |  integer  |   not null  |
+|   `event_id`  |  integer  |   not null, indexed, foreign key  |
+|   `user_id`   |  integer  |   not null, indexed, foreign key  |
 
 ### Categories Joins Table
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
-|   `event_id`  |  integer  |   not null  |
-| `category_id` |  integer  |   not null  |
+|   `event_id`  |  integer  |   not null, indexed, foreign key  |
+| `category_id` |  integer  |   not null, indexed, foreign key  |
