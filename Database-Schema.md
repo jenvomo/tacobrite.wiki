@@ -16,15 +16,20 @@
 | `description` |    text   |   not null  |
 |     `date`    |    date   |   not null  |
 |     `time`    |    time   |   not null  |
-|   `location`  |   string  |   not null  |
-|     `tags`    |   string  |      -      |
+|   `loc_line_one`  |   string  |   not null  |
+|   `loc_line_two`  |   string  |   not null  |
+|   `loc_city`  |   string  |   not null  |
+|   `loc_state`  |   string  |   not null  |
+|   `loc_zip`  |   string  |   not null  |
+|   `loc_lat`  |   string  |   not null  |
+|   `loc_long`  |   string  |   not null  |
 
 ### Registration / Tickets Table
 
 |  column name  | data type |   details   |
 |:-------------:|:---------:|:-----------:|
 |    `id`   |  integer  |   not null, unique, indexed, primary key  |
-|    `event_id`   |  integer  |   not null, foreign key  |
+|    `event_id`   |  integer  |   not null, indexed, foreign key  |
 |     `price`     |   float   |   not null  |
 |      `fee`      |   float   |   not null  |
 |      `info`     |    text   |      -      |
@@ -37,7 +42,7 @@
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
 |    `id`    |   integer  |   not null, unique, indexed, primary key  |
-|    `title`    |   string  |   not null  |
+|    `title`    |   string  |   not null, unique, indexed  |
 | `description` |    text   |   not null  |
 
 ## Joins Tables
