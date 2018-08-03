@@ -30,6 +30,8 @@
 |      `info`     |    text   |      -      |
 | `sale_end_date` |  datetime |   not null  |
 
+* event_id will correspond to the event the ticket is for
+
 ### Categories Table
 
 | column name | data type |   details   |
@@ -47,9 +49,13 @@
 |   `event_id`  |  integer  |   not null, indexed, foreign key  |
 |   `user_id`   |  integer  |   not null, indexed, foreign key  |
 
+* `event_id` will point to the event that the user (`user_id`) is attending
+
 ### Categories Joins Table
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
 |   `event_id`  |  integer  |   not null, indexed, foreign key  |
 | `category_id` |  integer  |   not null, indexed, foreign key  |
+
+* `event_id` will point to the event that is in the category (`category_id`)
