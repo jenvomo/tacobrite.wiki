@@ -1,5 +1,3 @@
-## MVP List
-
 (Eventbrite), an Eventbrite clone, is an event registration site that allows users to create events, search for events, and register to attend events.
 
 ### 1. New account creation, login, and guest/demo login (2 days)
