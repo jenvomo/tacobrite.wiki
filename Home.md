@@ -2,7 +2,7 @@ Welcome to the Eventbrite_Clone wiki!
 
 Eventbrite Clone Design Documents
 ======
-[EventBrite Clone Live](...)
+[Eventbrite Clone Live](...)
 
 * [MVP List](https://github.com/jenkennedy/Eventbrite_Clone/wiki/MVP-List)
 * [Schema](https://github.com/jenkennedy/Eventbrite_Clone/wiki/Database-Schema)
