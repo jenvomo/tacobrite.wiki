@@ -4,7 +4,7 @@
 * Users can sign up, login, and logout
 * Users can use demo login to try out the site
 * Users don't have access to certain features unless they login (create event, register, etc.)
-* Bonus: Users can upload a profile photo
+* Bonus: Users can upload a profile photo (AWS)
 ### 2. Production README (0.5 days)
 ### 3. Hosting on Heroku (0.5 days)
 ### 4. Events (2 days)
