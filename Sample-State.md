@@ -16,8 +16,7 @@
         description: 'Come join your cohort mates for a brewski',
         date: 'Aug 3 2018',
         time: ,
-        location: 'aA office',
-        tags: [1]
+        location: 'aA office'
       }
     },
     tickets: {},
