@@ -1,4 +1,4 @@
-## Minimum Viable Product milestones - Eventbrite Clone
+## MVP List
 
 (Eventbrite), an Eventbrite clone, is an event registration site that allows users to create events, search for events, and register to attend events.
 
