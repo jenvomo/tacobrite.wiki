@@ -4,8 +4,18 @@
 |:---------------:|:---------:|:-------------------------:|
 |        `id`       |  integer  | not null, unique, indexed, primary key |
 |      `email`      |   string  | not null, unique, indexed |
+| `first_name` |   string  |          not null         |
+| `last_name` |   string  |          not null         |
 | `password_digest` |   string  |          not null         |
+| `img_url` |   string  |          -         |
 |  `session_token`  |   string  | not null, unique, indexed |
+|   `home_loc_ln_one`  |   string  |   not null  |
+|   `home_loc_ln_two`  |   string  |   not null  |
+|   `home_loc_city`  |   string  |   not null  |
+|   `home_loc_state`  |   string  |   not null  |
+|   `home_loc_zip`  |   string  |   not null  |
+|   `home_loc_lat`  |   string  |   not null  |
+|   `home_loc_long`  |   string  |   not null  |
 
 ### Events Table
 
