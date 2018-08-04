@@ -1,22 +1,24 @@
 ## Minimum Viable Product milestones - Eventbrite Clone
 
-1. New account creation, login, and guest/demo login (2 days)
-   * Users can sign up, login, and logout
-   * Users can use demo login to try out the site
-   * Users don't have access to certain features unless they login (create event, register, etc.)
-2. Production README (0.5 days)
-3. Hosting on Heroku (0.5 days)
-4. Events (2 days)
-   * Logged in users can create an event 
-   * Users can view events
-   * Logged in users can edit their events
-5. Registration / Tickets (2 days)
-   * Logged in users can register for an event
-6. Categories (2 days)
-   * Users can add their event to different categories
-   * Users can see events in a specific category
-7. Bookmark events (1 days)
-   * Users can bookmark an event 
-   * Users can view a page with their bookmarked events
-* Bonus: Google Maps integration (2 days)
-* Bonus: Search (2 days)
+(Eventbrite), an Eventbrite clone, is an event registration site that allows users to create events, search for events, and register to attend events.
+
+### 1. New account creation, login, and guest/demo login (2 days)
+* Users can sign up, login, and logout
+* Users can use demo login to try out the site
+* Users don't have access to certain features unless they login (create event, register, etc.)
+### 2. Production README (0.5 days)
+### 3. Hosting on Heroku (0.5 days)
+### 4. Events (2 days)
+* Logged in users can create an event 
+* Users can view events
+* Logged in users can edit their events
+### 5. Registration / Tickets (2 days)
+* Logged in users can register for an event
+### 6. Categories (2 days)
+* Users can add their event to different categories
+* Users can see events in a specific category
+### 7. Bookmark events (1 days)
+* Users can bookmark an event 
+* Users can view a page with their bookmarked events
+### * Bonus: Google Maps integration (2 days)
+### * Bonus: Search (2 days)
