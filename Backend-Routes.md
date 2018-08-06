@@ -2,6 +2,7 @@
 * `GET /` `StaticPagesController#root`
 ## API Endpoints
 ### `users`
+* `GET /api/users/` - returns `current_user` information to be displayed as profile page 
 * `POST /api/users` - sign up
 ### `session`
 * `POST /api/session` - log in
