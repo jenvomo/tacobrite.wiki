@@ -4,18 +4,16 @@
     users: {
       1: {
         id: 1,
-        email: 'aAOffice@aa.io',
-        first_name: '',
-        last_name: '',
-        password_digest: '',
-        session_token: '',
-        home_loc_ln_one: '',
-        home_loc_ln_two: '',
-        home_loc_city: '',
-        home_loc_state: '',
-        home_loc_zip: '',
-        home_loc_lat: '',
-        home_loc_long: '',
+        email: 'jennifer@aa.io',
+        firstName: 'Jennifer',
+        lastName: 'Kennedy',
+        homeLocLnOne: '1809 Fourth St',
+        homeLocLnTwo: '',
+        homeLocCity: 'Berkeley',
+        homeLocState: 'CA',
+        homeLocZip: '94710',
+        homeLocLat: '37.869814',
+        homeLocLong: '-122.300334',
         events: [1],
         tickets: [1]
       }
@@ -27,24 +25,24 @@
         description: 'Come join your cohort mates for a brewski',
         date: 'Aug 3 2018',
         time: ,
-        loc_ln_one: '',
-        loc_ln_two: '',
-        loc_city: '',
-        loc_state: '',
-        loc_zip: '',
-        loc_lat: '',
-        loc_long: '',
+        locLnOne: '825 Battery St',
+        locLnTwo: '',
+        locCity: 'San Francisco',
+        locState: 'CA',
+        locZip: '94111',
+        locLat: '37.799120',
+        locLong: '-122.401341',
         tags: [1]
       }
     },
     tickets: {
       1: {
         id: 1,
-        event_id: 1,
+        eventId: 1,
         price: 0.00,
         fee: 0.99,
         info: 'General admission to happy hour.',
-        sale_end_date: 'Aug 2 2018 21:00:00'
+        saleEndDate: 'Aug 2 2018 21:00:00'
       }
     },
     categories: {
