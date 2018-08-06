@@ -20,3 +20,4 @@
 * `DELETE /api/tickets/:id` - remove a ticket
 ### `categories`
 * `GET /api/categories` - returns all categories
+Note: categories does not have a `POST` or `DELETE` route because users cannot create or destroy categories.
