@@ -1,5 +1,19 @@
+Components are organized in the following way:
 * `Root`
    * `App`
       * `Navbar`
       * (main component)
       * `Footer`
+
+Routes in `App` that will be rendered between the `Navbar` and the `Footer`:
+* `/`
+   * `Splash`
+* `/signup`
+   * `SessionForm`
+* `/login`
+   * `SessionForm`
+* `/events`
+   * `EventIndex`
+      * `EventIndexItem`
+* `/events/new`
+   * `EventForm`
