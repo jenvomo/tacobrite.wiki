@@ -12,8 +12,17 @@ Routes in `App` that will be rendered between the `Navbar` and the `Footer`:
    * `SessionForm`
 * `/login`
    * `SessionForm`
+* `/users/:userId`
+   * `ProfileComponent`
 * `/events`
    * `EventIndex`
       * `EventIndexItem`
 * `/events/new`
    * `EventForm`
+* `/events/:eventId`
+   * `EventShow`
+* `/events/:eventId/edit`
+   * `EventForm`
+* `/tickets`
+   * `TicketIndex`
+      * `TicketIndexItem`
