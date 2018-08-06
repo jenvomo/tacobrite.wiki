@@ -17,6 +17,8 @@ Routes in `App` that will be rendered between the `Navbar` and the `Footer`:
 * `/events`
    * `EventIndex`
       * `EventIndexItem`
+   * `CategoryIndex`
+      * `CategoryIndexItem`
 * `/events/new`
    * `EventForm`
 * `/events/:eventId`
