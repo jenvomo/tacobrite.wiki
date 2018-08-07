@@ -13,9 +13,9 @@
 |   `home_loc_ln_two`  |   string  |   not null  |
 |   `home_loc_city`  |   string  |   not null  |
 |   `home_loc_state`  |   string  |   not null  |
-|   `home_loc_zip`  |   float  |   not null  |
+|   `home_loc_zip`  |   string  |   not null  |
 |   `home_loc_lat`  |   float  |   not null  |
-|   `home_loc_long`  |   string  |   not null  |
+|   `home_loc_long`  |   float  |   not null  |
 
 ### Events Table
 
@@ -32,8 +32,8 @@
 |   `loc_city`  |   string  |   not null  |
 |   `loc_state`  |   string  |   not null  |
 |   `loc_zip`  |   string  |   not null  |
-|   `loc_lat`  |   string  |   not null  |
-|   `loc_long`  |   string  |   not null  |
+|   `loc_lat`  |   float  |   not null  |
+|   `loc_long`  |   float  |   not null  |
 
 * `creator_id` will correspond to the user(`user_id`) that created the event
 
