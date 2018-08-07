@@ -26,6 +26,7 @@
 | `description` |    text   |   not null  |
 |     `date`    |    date   |   not null  |
 |     `time`    |    time   |   not null  |
+|     `creator_id`    |    integer   |   not null, indexed  |
 |   `loc_line_one`  |   string  |   not null  |
 |   `loc_line_two`  |   string  |   not null  |
 |   `loc_city`  |   string  |   not null  |
@@ -33,6 +34,8 @@
 |   `loc_zip`  |   string  |   not null  |
 |   `loc_lat`  |   string  |   not null  |
 |   `loc_long`  |   string  |   not null  |
+
+* `creator_id` will correspond to the user(`user_id`) that created the event
 
 ### Registration / Tickets Table
 
