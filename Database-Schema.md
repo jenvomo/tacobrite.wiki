@@ -13,8 +13,8 @@
 |   `home_loc_ln_two`  |   string  |   not null  |
 |   `home_loc_city`  |   string  |   not null  |
 |   `home_loc_state`  |   string  |   not null  |
-|   `home_loc_zip`  |   string  |   not null  |
-|   `home_loc_lat`  |   string  |   not null  |
+|   `home_loc_zip`  |   float  |   not null  |
+|   `home_loc_lat`  |   float  |   not null  |
 |   `home_loc_long`  |   string  |   not null  |
 
 ### Events Table
