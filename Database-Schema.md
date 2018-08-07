@@ -56,7 +56,6 @@
 |    `user_id`   |  integer  |   not null, indexed, foreign key  |
 |     `price`     |   float   |   not null  |
 |      `qty`      |   integer   |   not null  |
-|      `info`     |    text   |      -      |
 | `sale_end_date` |  datetime |   not null  |
 
 * `event_id` will correspond to the event the ticket is for
