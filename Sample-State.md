@@ -32,7 +32,7 @@
         locZip: '94111',
         locLat: '37.799120',
         locLong: '-122.401341',
-        tags: [1]
+        categories: [1]
       }
     },
     tickets: {
