@@ -16,6 +16,8 @@ Routes in `App` that will be rendered between the `Navbar` and the `Footer`:
    * `ProfileComponent`
    * `UserTicketIndex`
       * `TicketIndexItem`
+   * `UserBookmarkIndex`
+      *`BookmarkIndexItem`
 * `/events`
    * `EventIndex`
       * `EventIndexItem`
