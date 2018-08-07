@@ -37,19 +37,6 @@
 
 * `creator_id` will correspond to the user(`user_id`) that created the event
 
-### Registration / Tickets Table
-
-|  column name  | data type |   details   |
-|:-------------:|:---------:|:-----------:|
-|    `id`   |  integer  |   not null, unique, indexed, primary key  |
-|    `event_id`   |  integer  |   not null, indexed, foreign key  |
-|     `price`     |   float   |   not null  |
-|      `fee`      |   float   |   not null  |
-|      `info`     |    text   |      -      |
-| `sale_end_date` |  datetime |   not null  |
-
-* `event_id` will correspond to the event the ticket is for
-
 ### Categories Table
 
 | column name | data type |   details   |
@@ -60,15 +47,20 @@
 
 ## Joins Tables
 
-### My Tickets Joins Table
+### Tickets Joins Table
 
-| column name | data type |   details   |
-|:-----------:|:---------:|:-----------:|
-|   `id`  |  integer  |   not null, indexed, primary key  |
-|   `event_id`  |  integer  |   not null, indexed, foreign key  |
-|   `user_id`   |  integer  |   not null, indexed, foreign key  |
+|  column name  | data type |   details   |
+|:-------------:|:---------:|:-----------:|
+|    `id`   |  integer  |   not null, unique, indexed, primary key  |
+|    `event_id`   |  integer  |   not null, indexed, foreign key  |
+|    `user_id`   |  integer  |   not null, indexed, foreign key  |
+|     `price`     |   float   |   not null  |
+|      `qty`      |   integer   |   not null  |
+|      `info`     |    text   |      -      |
+| `sale_end_date` |  datetime |   not null  |
 
-* `event_id` will point to the event that the user (`user_id`) is attending
+* `event_id` will correspond to the event the ticket is for
+* `user_id` will correspond to the user who purchased the ticket
 
 ### Categories Joins Table
 
