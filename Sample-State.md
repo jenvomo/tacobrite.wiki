@@ -56,6 +56,13 @@
         eventId: 1,
         categoryId: 1
       }
+    },
+    bookmarks: {
+      1: {
+        id: 1,
+        userId: 1,
+        eventId: 1
+      }
     }
   },
   session: { currentUser: 1 },
