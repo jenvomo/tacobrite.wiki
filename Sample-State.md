@@ -12,10 +12,8 @@
         homeLocCity: 'Berkeley',
         homeLocState: 'CA',
         homeLocZip: '94710',
-        homeLocLat: '37.869814',
-        homeLocLong: '-122.300334',
-        events: [1],
-        tickets: [1]
+        homeLocLat: 37.869814,
+        homeLocLong: -122.300334
       }
     },
     events: {
@@ -31,19 +29,18 @@
         locCity: 'San Francisco',
         locState: 'CA',
         locZip: '94111',
-        locLat: '37.799120',
-        locLong: '-122.401341',
-        categories: [1]
+        locLat: 37.799120,
+        locLong: -122.401341
       }
     },
     tickets: {
       1: {
         id: 1,
         eventId: 1,
+        userId: 1,
         price: 0.00,
-        fee: 0.99,
-        info: 'General admission to happy hour.',
-        saleEndDate: 'Aug 2 2018 21:00:00'
+        qty: 1,
+        saleEndDate: 'Aug 2 2018'
       }
     },
     categories: {
@@ -51,6 +48,13 @@
         id: 1,
         title: 'Networking',
         description: 'Hobbiests unit, business meetups, and discussions'
+      }
+    },
+    eventsByCategories : {
+      1: {
+        id: 1,
+        eventId: 1,
+        categoryId: 1
       }
     }
   },
