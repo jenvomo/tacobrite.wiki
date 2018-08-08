@@ -9,13 +9,13 @@
 | `password_digest` |   string  |          not null         |
 | `img_url` |   string  |          -         |
 |  `session_token`  |   string  | not null, unique, indexed |
-|   `home_loc_ln_one`  |   string  |   not null  |
-|   `home_loc_ln_two`  |   string  |   not null  |
-|   `home_loc_city`  |   string  |   not null  |
-|   `home_loc_state`  |   string  |   not null  |
-|   `home_loc_zip`  |   string  |   not null  |
-|   `home_loc_lat`  |   float  |   not null  |
-|   `home_loc_long`  |   float  |   not null  |
+|   `home_loc_ln_one`  |   string  |   -  |
+|   `home_loc_ln_two`  |   string  |   -  |
+|   `home_loc_city`  |   string  |   -  |
+|   `home_loc_state`  |   string  |   -  |
+|   `home_loc_zip`  |   string  |   -  |
+|   `home_loc_lat`  |   float  |   -  |
+|   `home_loc_long`  |   float  |  -  |
 
 ### Events Table
 
