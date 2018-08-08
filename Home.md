@@ -1,8 +1,8 @@
 Welcome to the Eventbrite_Clone wiki!
 
-Eventbrite Clone Design Documents
+Eventliter Design Documents
 ======
-[Eventbrite Clone Live](...)
+[Eventliter](https://eventliter.herokuapp.com/)
 
 * [MVP List](https://github.com/jenkennedy/Eventbrite_Clone/wiki/MVP-List)
 * [Schema](https://github.com/jenkennedy/Eventbrite_Clone/wiki/Database-Schema)
