@@ -1,4 +1,4 @@
-Welcome to the Eventbrite_Clone wiki!
+Welcome to the Eventliter wiki!
 
 Eventliter Design Documents
 ======
