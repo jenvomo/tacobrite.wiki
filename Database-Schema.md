@@ -56,7 +56,7 @@
 |    `user_id`   |  integer  |   not null, indexed, foreign key  |
 |     `price`     |   float   |   not null  |
 |      `qty`      |   integer   |   not null  |
-| `sale_end_date` |  datetime |   not null  |
+| `sale_end_date` |  date |   not null  |
 
 * `event_id` will correspond to the event the ticket is for
 * `user_id` will correspond to the user who purchased the ticket
