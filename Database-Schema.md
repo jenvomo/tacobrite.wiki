@@ -4,8 +4,8 @@
 |:---------------:|:---------:|:-------------------------:|
 |        `id`       |  integer  | not null, unique, indexed, primary key |
 |      `email`      |   string  | not null, unique, indexed |
-| `first_name` |   string  |          -         |
-| `last_name` |   string  |          -         |
+| `first_name` |   string  |          not null         |
+| `last_name` |   string  |          not null         |
 | `password_digest` |   string  |          not null         |
 | `img_url` |   string  |          -         |
 |  `session_token`  |   string  | not null, unique, indexed |
