@@ -37,7 +37,7 @@
 |   `loc_lat`  |   float  |   not null  |
 |   `loc_long`  |   float  |   not null  |
 
-* `creator_id` will correspond to the user(`user_id`) that created the event
+* `organizer_id` will correspond to the user(`user_id`) that created the event
 
 ### Categories Table
 
