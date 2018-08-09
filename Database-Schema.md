@@ -27,6 +27,7 @@
 |     `date`    |    date   |   not null  |
 |     `time`    |    time   |   not null  |
 |     `creator_id`    |    integer   |   not null, indexed  |
+|     `img_url`    |    string   |   -  |
 |   `loc_line_one`  |   string  |   not null  |
 |   `loc_line_two`  |   string  |   not null  |
 |   `loc_city`  |   string  |   not null  |
