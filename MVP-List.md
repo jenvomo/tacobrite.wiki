@@ -1,6 +1,6 @@
 Eventliter, an Eventbrite clone, is an event registration site that allows users to create events, search for events, and register to attend events.
 
-### 1. New account creation, login, and guest/demo login (2 days)
+### 1. New account creation, login, and guest/demo login (2.5 days)
 * Users can sign up, login, and logout
 * Users can use demo login to try out the site
 * Users don't have access to certain features unless they login (create event, register, etc.)
