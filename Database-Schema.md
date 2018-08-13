@@ -27,6 +27,7 @@
 |     `date`    |    date   |   not null  |
 |     `time`    |    time   |   not null  |
 |     `organizer_id`    |    integer   |   not null, indexed  |
+|     `organizer_name`    |    string   |   -  |
 |     `organizer_description`    |    text   |   -  |
 |     `img_url`    |    string   |   -  |
 |   `loc_line_one`  |   string  |   not null  |
