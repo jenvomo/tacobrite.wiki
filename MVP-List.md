@@ -8,6 +8,7 @@ Eventliter, an Eventbrite clone, is an event registration site that allows users
 ### 2. Hosting on Heroku (0.5 days - completed 8/8/18)
 ### 3. Events - CRUD (2 days)
 * Logged in users can create an event 
+* Users can upload photo for event (AWS)
 * Users can view events
 * Logged in users can edit their events
 * Users don't have access to certain features unless they login (create event, register, etc.)
