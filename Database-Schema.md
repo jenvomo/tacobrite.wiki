@@ -66,7 +66,7 @@
 * `event_id` will correspond to the event the ticket is for
 * `user_id` will correspond to the user who purchased the ticket
 
-### Categories Joins Table
+### EventCategories Joins Table
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
