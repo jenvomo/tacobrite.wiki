@@ -26,8 +26,8 @@
 | `description` |    text   |   not null  |
 |     `date`    |    date   |   not null  |
 |     `time`    |    time   |   not null  |
-|     `end_date`    |    date   |   not null  |
-|     `end_time`    |    time   |   not null  |
+|     `end_date`    |    date   |   -  |
+|     `end_time`    |    time   |   -  |
 |     `organizer_id`    |    integer   |   not null, indexed  |
 |     `organizer_name`    |    string   |   -  |
 |     `organizer_description`    |    text   |   -  |
