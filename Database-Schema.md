@@ -1,4 +1,4 @@
-### Users Table
+`users` 
 
 |   column name   | data type |          details          |
 |:---------------:|:---------:|:-------------------------:|
@@ -17,7 +17,7 @@
 |   `home_loc_lat`  |   float  |   -  |
 |   `home_loc_long`  |   float  |  -  |
 
-### Events Table
+`events`
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
@@ -42,7 +42,7 @@
 
 * `organizer_id` will correspond to the user(`user_id`) that created the event
 
-### Categories Table
+`categories`
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
@@ -52,7 +52,7 @@
 
 ## Joins Tables
 
-### Tickets Joins Table
+`tickets`
 
 |  column name  | data type |   details   |
 |:-------------:|:---------:|:-----------:|
@@ -66,7 +66,7 @@
 * `event_id` will correspond to the event the ticket is for
 * `user_id` will correspond to the user who purchased the ticket
 
-### EventCategories Joins Table
+`event_categories`
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
@@ -76,7 +76,7 @@
 
 * `event_id` will point to the event that is in the category (`category_id`)
 
-### Bookmarks Joins Table
+`bookmarks`
 
 | column name | data type |   details   |
 |:-----------:|:---------:|:-----------:|
