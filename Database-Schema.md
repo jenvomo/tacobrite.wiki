@@ -39,6 +39,16 @@
 |   `loc_zip`  |   string  |   not null  |
 |   `loc_lat`  |   float  |   not null  |
 |   `loc_long`  |   float  |   not null  |
+|   `tix_title`  |   float  |   not null  |
+| `tix_desc` |  text |     |
+|   `tix_qty`  |   integer  |   not null  |
+|   `tix_price`  |   float  |   not null  |
+| `sale_start_date` |  date |     |
+| `sale_start_time` |  time |     |
+| `sale_end_date` |  date |     |
+| `sale_end_time` |  time |     |
+| `tix_qty_per_min` |  integer |     |
+| `tix_qty_per_max` |  integer |     |
 
 * `organizer_id` will correspond to the user(`user_id`) that created the event
 
@@ -59,9 +69,7 @@
 |    `id`   |  integer  |   not null, unique, indexed, primary key  |
 |    `event_id`   |  integer  |   not null, indexed, foreign key  |
 |    `user_id`   |  integer  |   not null, indexed, foreign key  |
-|     `price`     |   float   |   not null  |
 |      `qty`      |   integer   |   not null  |
-| `sale_end_date` |  date |   not null  |
 
 * `event_id` will correspond to the event the ticket is for
 * `user_id` will correspond to the user who purchased the ticket
